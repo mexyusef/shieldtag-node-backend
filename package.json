@@ -1,0 +1,42 @@
+{
+  "name": "shieldtag-node-backend",
+  "version": "1.0.0",
+  "description": "Holographic Product Security API - Backend system for Shieldtag's security and brand protection solutions",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "init": "node scripts/init.js",
+    "seed": "node -e \"require('./src/config/seed').seedDatabase()\"",
+    "build": "echo 'No build step required for Node.js'",
+    "lint": "echo 'Add ESLint configuration for linting'",
+    "docker:build": "docker build -t shieldtag-api .",
+    "docker:run": "docker run -p 3000:3000 shieldtag-api",
+    "docker:compose": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": ["holographic", "security", "api", "nodejs", "express", "mysql", "authentication"],
+  "author": "Yusef Ulum",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.14.3"
+  },
+  "devDependencies": {
+    "jest": "^30.0.5",
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.4"
+  }
+}
